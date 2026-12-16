@@ -4,7 +4,7 @@ window.VYREX = {
   // Enlace de compra de Polar (Catalog → Checkout Links). Cambia al de tu cuenta REAL cuando vendas.
   checkout: 'https://sandbox-api.polar.sh/v1/checkout-links/polar_cl_Z4aiHpyR9mQwGRUr3fFVBrStpEWVzugLLG4az07ndeg/redirect',
   // Enlace directo al instalador (por ejemplo en GitHub Releases)
-  descarga: 'https://github.com/TU-USUARIO/jf-vyrex-lyrics/releases/latest/download/JF-Vyrex-Lyrics-Setup.exe',
+  descarga: 'https://github.com/jfsystem111/jf-vyrex-lyrics/releases/latest/download/JF-Vyrex-Lyrics-Setup.exe',
   // Tu correo de soporte
   correo: 'jfsystem111@gmail.com',
 };
