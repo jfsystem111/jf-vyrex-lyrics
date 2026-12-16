@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gracias por tu compra · JF Vyrex Lyrics</title>
-<meta name="claude:search" content="Página de agradecimiento después de comprar JF Vyrex Lyrics. Explica en tres pasos cómo descargar la app, copiar la clave de licencia y activarla. Estilo oscuro con rojo.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you · JF Vyrex Lyrics</title>
+<meta name="claude:search" content="Thank-you page after buying JF Vyrex Lyrics. Explains in three steps how to download the app, copy the license key and activate it. Multi-language, dark theme with red.">
 <link rel="icon" href="img/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css"><script src="config.js"></script></head><body>
-<nav class="top"><div class="wrap"><a class="brand" href="index.html"><img src="img/vyrex-mark.png" alt=""><img src="img/vyrex-wordmark.png" alt="JF Vyrex Lyrics"></a><a class="l" href="index.html#precio">Precio</a><a class="l" href="index.html#preguntas">Preguntas</a></div></nav>
+<nav class="top"><div class="wrap"><a class="brand" href="index.html"><img src="img/vyrex-mark.png" alt=""><img src="img/vyrex-wordmark.png" alt="JF Vyrex Lyrics"></a>
+<a class="l" href="index.html#precio" data-i18n="nav_price">Price</a><a class="l" href="index.html#preguntas" data-i18n="nav_faq">FAQ</a>
+<div class="lang" id="lang"><button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false"><span class="flag" id="langFlag"></span><span id="langName">EN</span><span class="caret">▾</span></button><div class="lang-menu" id="langMenu" role="listbox" hidden></div></div>
+</div></nav>
 <style>
 .thanks{min-height:70vh;display:grid;place-items:center;text-align:center;padding:60px 20px;background:radial-gradient(50% 50% at 50% 30%,rgba(255,45,75,.25),transparent 70%)}
 .thanks img{width:110px;margin:0 auto 10px;filter:drop-shadow(0 8px 26px rgba(255,30,60,.6));animation:pop .8s ease}
@@ -15,16 +18,17 @@
 </style>
 <main class="thanks"><div>
 <img src="img/vyrex-mark.png" alt="">
-<h1>¡Gracias! Ya es tuya. 🎉</h1>
-<p class="mut">Tu clave de licencia te llegó al correo y también aparece en la confirmación de Polar.</p>
+<h1 data-i18n="g_title">Thank you! It's yours now. 🎉</h1>
+<p class="mut" data-i18n="g_sub">Your license key arrived in your email and also appears in the Polar confirmation.</p>
 <ol>
-<li><b>Descarga e instala</b> JF Vyrex Lyrics si todavía no la tienes.</li>
-<li><b>Copia tu clave</b> (empieza con <code>VYREX-</code>).</li>
-<li>En la app ve a <b>Ajustes → 🔑 Licencia → Tengo una clave</b>, pégala y pulsa <b>Activar en este equipo</b>.</li>
+<li data-i18n="g_s1"><b>Download and install</b> JF Vyrex Lyrics if you don't have it yet.</li>
+<li data-i18n="g_s2"><b>Copy your key</b> (it starts with <code>VYREX-</code>).</li>
+<li data-i18n="g_s3">In the app go to <b>Settings → 🔑 License → I have a key</b>, paste it and press <b>Activate on this device</b>.</li>
 </ol>
-<a class="btn red js-dl" href="index.html#precio">⬇ Descargar JF Vyrex Lyrics</a>
-<p class="mut" style="margin-top:22px;font-size:14px">¿Algún problema? Escríbenos a <b class="js-mail"></b></p>
+<a class="btn red js-dl" href="index.html#precio" data-i18n="g_dl">⬇ Download JF Vyrex Lyrics</a>
+<p class="mut" style="margin-top:22px;font-size:14px" data-i18n="g_help">Any problem? Write to us at <span class="js-mail"></span></p>
 </div></main>
 <footer><div class="wrap"><img src="img/brand-jdfr.png" alt="JDFR SST"><div>JF Vyrex Lyrics · © 2026 JDFR SST</div>
-<nav><a href="index.html">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a></nav></div></footer>
+<nav><a href="index.html">← JF Vyrex Lyrics</a><a href="terminos.html" data-i18n="foot_terms">Terms</a><a href="privacidad.html" data-i18n="foot_priv">Privacy</a></nav></div></footer>
+<script src="i18n.js"></script>
 </body></html>

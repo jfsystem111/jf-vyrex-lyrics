@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JF Vyrex Lyrics</title>
-<meta name="claude:search" content="Página de ventas de una app de escritorio para Windows que muestra la letra de las canciones palabra por palabra al ritmo de la música. Tiene galería de estilos animados, funciones, precio de pago único con botón de compra, prueba gratis y preguntas frecuentes. Estilo oscuro con rojo y capturas de neón.">
-<meta name="description" content="Letras sincronizadas palabra por palabra al ritmo de tu música, para Spotify, YouTube Music, Apple Music y más. Prueba gratis 48 h. Pago único.">
-<meta property="og:title" content="JF Vyrex Lyrics — tu música, palabra por palabra">
-<meta property="og:description" content="Letras animadas al ritmo de tu música en tu PC. Prueba gratis 48 h.">
+<meta name="claude:search" content="Sales page for a Windows desktop app that shows song lyrics word by word in time with the music. Multi-language (English default, with a flag switcher). Has an animated style gallery, features, one-time price with buy button, free trial and FAQ. Dark theme with red and neon screenshots.">
+<meta name="description" content="Lyrics synced word by word to your music, for Spotify, YouTube Music, Apple Music and more. 48 h free trial. One-time payment.">
+<meta property="og:title" content="JF Vyrex Lyrics — your music, word by word">
+<meta property="og:description" content="Animated lyrics in time with your music on your PC. 48 h free trial.">
 <meta property="og:image" content="img/hero.webp">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,11 +19,15 @@
 
 <nav class="top"><div class="wrap">
   <a class="brand" href="#"><img src="img/vyrex-mark.png" alt=""><img src="img/vyrex-wordmark.png" alt="JF Vyrex Lyrics"></a>
-  <a class="l" href="#funciones">Funciones</a>
-  <a class="l" href="#estilos">Estilos</a>
-  <a class="l" href="#precio">Precio</a>
-  <a class="l" href="#preguntas">Preguntas</a>
-  <a class="btn red js-dl" href="#precio">Descargar gratis</a>
+  <a class="l" href="#funciones" data-i18n="nav_feat">Features</a>
+  <a class="l" href="#estilos" data-i18n="nav_styles">Styles</a>
+  <a class="l" href="#precio" data-i18n="nav_price">Price</a>
+  <a class="l" href="#preguntas" data-i18n="nav_faq">FAQ</a>
+  <div class="lang" id="lang">
+    <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false"><span class="flag" id="langFlag"></span><span id="langName">EN</span><span class="caret">▾</span></button>
+    <div class="lang-menu" id="langMenu" role="listbox" hidden></div>
+  </div>
+  <a class="btn red js-dl" href="#precio" data-i18n="nav_dl">Download free</a>
 </div></nav>
 
 <style>
@@ -50,19 +54,19 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <h1>Tu música,<br><em>palabra por palabra.</em></h1>
-      <p class="lead">JF Vyrex Lyrics detecta la canción que suena en tu PC y te muestra la letra animada al ritmo exacto, con fondos que toman los colores de la portada.</p>
+      <h1 data-i18n="hero_h1">Your music,<br><em>word by word.</em></h1>
+      <p class="lead" data-i18n="hero_lead">JF Vyrex Lyrics detects the song playing on your PC and shows the lyrics animated in perfect time, with backgrounds that take the colors of the cover art.</p>
       <div class="cta">
-        <a class="btn red js-dl" href="#precio">⬇ Descargar prueba gratis</a>
-        <a class="btn ghost js-buy" href="#precio" data-polar-checkout data-polar-checkout-theme="dark">Comprar · $<span class="js-price">9.99</span></a>
+        <a class="btn red js-dl" href="#precio" data-i18n="hero_dl">⬇ Download free trial</a>
+        <a class="btn ghost js-buy" href="#precio" data-polar-checkout data-polar-checkout-theme="dark" data-i18n="hero_buy">Buy · $<span class="js-price">9.99</span></a>
       </div>
-      <small>48 horas gratis, sin tarjeta · Windows 10 y 11 · Pago único, sin suscripción</small>
+      <small data-i18n="hero_small">48 hours free, no card · Windows 10 and 11 · One-time payment, no subscription</small>
     </div>
-    <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/hero.webp" alt="JF Vyrex Lyrics mostrando la letra en estilo Constelación sobre la portada, con reloj de cristal y barra de controles" width="1600" height="900"></div>
+    <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/hero.webp" alt="JF Vyrex Lyrics showing the lyrics in Constellation style over the cover art, with glass clock and control bar" width="1600" height="900"></div>
   </div>
   <div class="wrap apps">
-    <b>Funciona con lo que ya escuchas</b>
-    <span>Spotify</span><span>YouTube Music</span><span>YouTube</span><span>Apple Music</span><span>SoundCloud</span><span>Deezer</span><span>TIDAL</span><span>Amazon Music</span><span>+ apps de Windows con controles de música</span>
+    <b data-i18n="apps_label">Works with what you already play</b>
+    <span>Spotify</span><span>YouTube Music</span><span>YouTube</span><span>Apple Music</span><span>SoundCloud</span><span>Deezer</span><span>TIDAL</span><span>Amazon Music</span><span data-i18n="apps_more">+ Windows apps with media controls</span>
   </div>
 </header>
 
@@ -86,35 +90,35 @@
 <section class="feat" id="funciones"><div class="wrap">
   <div class="row">
     <div>
-      <h2>Se conecta solo.<br>Tú solo pones play.</h2>
-      <p>No hay que buscar ni pegar nada. La app lee lo que suena en Windows y en tu navegador, encuentra la letra sincronizada y la sigue segundo a segundo, aunque adelantes o pauses la canción.</p>
-      <ul><li>Detecta la app que suena y cambia sola entre ellas</li><li>Con la extensión para Chrome o Edge sabe el segundo exacto de Spotify Web, YouTube y más</li><li>Controla play, pausa, anterior y siguiente desde la misma pantalla</li></ul>
+      <h2 data-i18n="f1_h2">It connects itself.<br>You just press play.</h2>
+      <p data-i18n="f1_p">No searching, no pasting. The app reads what's playing on Windows and in your browser, finds the synced lyrics and follows them second by second, even if you skip or pause the song.</p>
+      <ul><li data-i18n="f1_l1">Detects the app that's playing and switches between them on its own</li><li data-i18n="f1_l2">With the Chrome or Edge extension it knows the exact second of Spotify Web, YouTube and more</li><li data-i18n="f1_l3">Control play, pause, previous and next from the same screen</li></ul>
     </div>
-    <div class="shot"><img src="img/karaoke.webp" alt="Estilo Karaoke con la línea actual resaltada" loading="lazy" width="1100" height="619"></div>
+    <div class="shot"><img src="img/karaoke.webp" alt="Karaoke style with the current line highlighted" loading="lazy" width="1100" height="619"></div>
   </div>
   <div class="row flip">
     <div>
-      <h2>Cada palabra cae<br>en el golpe.</h2>
-      <p>Las palabras aparecen al ritmo de la canción: la app calcula el tempo, alinea cada palabra con el compás y, si quieres, escucha el audio de tu PC para que los efectos latan con el bajo.</p>
-      <ul><li>Sincronización palabra por palabra cuando la letra lo permite</li><li>Ajuste fino de adelanto y retraso</li><li>DJ inteligente: cambia de estilo y fondo en el coro según la energía de la canción</li></ul>
+      <h2 data-i18n="f2_h2">Every word lands<br>on the beat.</h2>
+      <p data-i18n="f2_p">The words appear in time with the song: the app works out the tempo, aligns each word to the beat and, if you want, listens to your PC's audio so the effects pulse with the bass.</p>
+      <ul><li data-i18n="f2_l1">Word-by-word sync when the lyrics allow it</li><li data-i18n="f2_l2">Fine-tune the lead and delay</li><li data-i18n="f2_l3">Smart DJ: switches style and background on the chorus based on the song's energy</li></ul>
     </div>
-    <div class="shot"><img src="img/hacia-ti.webp" alt="Estilo Hacia ti con una palabra grande sobre una galaxia" loading="lazy" width="1100" height="619"></div>
+    <div class="shot"><img src="img/hacia-ti.webp" alt="Toward you style with a big word over a galaxy" loading="lazy" width="1100" height="619"></div>
   </div>
   <div class="row">
     <div>
-      <h2>Tu portada<br>es el escenario.</h2>
-      <p>El fondo toma los colores de la portada de cada canción y se mueve con ella. Si prefieres, elige un paisaje, el espacio, una galaxia, niebla o un fondo retro.</p>
-      <ul><li>8 fondos animados, en calidad HD</li><li>Temas guardables: tu combinación favorita con un clic</li><li>Estudio 3D para elegir estilos y fondos viendo el resultado en vivo</li></ul>
+      <h2 data-i18n="f3_h2">Your cover art<br>is the stage.</h2>
+      <p data-i18n="f3_p">The background takes the colors of each song's cover and moves with it. Or pick a landscape, space, a galaxy, mist or a retro background.</p>
+      <ul><li data-i18n="f3_l1">8 animated backgrounds, in HD</li><li data-i18n="f3_l2">Saveable themes: your favorite combo in one click</li><li data-i18n="f3_l3">3D Studio to pick styles and backgrounds seeing the result live</li></ul>
     </div>
-    <div class="shot"><img src="img/paisaje.webp" alt="Estilo Órbita sobre un paisaje nocturno con aurora" loading="lazy" width="1100" height="619"></div>
+    <div class="shot"><img src="img/paisaje.webp" alt="Orbit style over a night landscape with aurora" loading="lazy" width="1100" height="619"></div>
   </div>
   <div class="extras">
-    <div><h3>Reloj de cristal</h3><p>Grande y transparente, se funde con el fondo como en el iPhone. Con 5 diseños.</p></div>
-    <div><h3>Borde LED</h3><p>Una línea de luz recorre el contorno de la pantalla al ritmo, con los colores de la portada.</p></div>
-    <div><h3>Miniatura flotante</h3><p>Una ventanita siempre encima para seguir la letra mientras trabajas o juegas.</p></div>
-    <div><h3>Pantalla completa</h3><p>Para la tele, la fiesta o el segundo monitor. Los controles se esconden solos.</p></div>
-    <div><h3>Tus propios archivos</h3><p>También funciona con tus MP3 y archivos de música locales.</p></div>
-    <div><h3>Atajos</h3><p>Ctrl + Shift + L para mostrarla y Ctrl + Shift + M para la miniatura, desde cualquier app.</p></div>
+    <div><h3 data-i18n="ex1_h">Glass clock</h3><p data-i18n="ex1_p">Big and transparent, it blends into the background like on the iPhone. With 5 designs.</p></div>
+    <div><h3 data-i18n="ex2_h">LED border</h3><p data-i18n="ex2_p">A line of light runs around the edge of the screen to the beat, in the cover's colors.</p></div>
+    <div><h3 data-i18n="ex3_h">Floating mini window</h3><p data-i18n="ex3_p">A little always-on-top window to follow the lyrics while you work or play.</p></div>
+    <div><h3 data-i18n="ex4_h">Full screen</h3><p data-i18n="ex4_p">For the TV, the party or a second monitor. The controls hide on their own.</p></div>
+    <div><h3 data-i18n="ex5_h">Your own files</h3><p data-i18n="ex5_p">It also works with your local MP3s and music files.</p></div>
+    <div><h3 data-i18n="ex6_h">Shortcuts</h3><p data-i18n="ex6_p">Ctrl + Shift + L to show it and Ctrl + Shift + M for the mini window, from any app.</p></div>
   </div>
 </div></section>
 
@@ -131,12 +135,12 @@
 </style>
 <section class="styles" id="estilos">
   <div class="wrap head">
-    <h2 style="width:100%">14 formas de ver<br>tu canción.</h2>
-    <p>Desde una constelación que une las palabras con líneas, hasta letras que explotan en el golpe. Estos son algunos:</p>
-    <div class="nb"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Siguiente">›</button></div>
+    <h2 style="width:100%" data-i18n="st_h2">14 ways to see<br>your song.</h2>
+    <p data-i18n="st_p">From a constellation that joins the words with lines, to letters that explode on the beat. Here are some:</p>
+    <div class="nb"><button id="prev" aria-label="Previous">‹</button><button id="next" aria-label="Next">›</button></div>
   </div>
   <div class="rail" id="rail"></div>
-  <p class="wrap mut" style="font-size:13px;margin-top:8px">Capturas reales de la app con una canción y portada de ejemplo.</p>
+  <p class="wrap mut" style="font-size:13px;margin-top:8px" data-i18n="st_note">Real screenshots of the app with a sample song and cover.</p>
 </section>
 
 <style>
@@ -147,11 +151,11 @@
   .steps h3 { font-size: 26px; } .steps p { color: var(--mut); margin: 0; }
 </style>
 <section class="how"><div class="wrap">
-  <h2>Listo en 2 minutos.</h2>
+  <h2 data-i18n="how_h2">Ready in 2 minutes.</h2>
   <div class="steps">
-    <div><b>1</b><h3>Descarga e instala</h3><p>Un instalador normal de Windows. Tienes 48 horas gratis con todas las funciones, sin poner tarjeta.</p></div>
-    <div><b>2</b><h3>Pon tu música</h3><p>Abre Spotify, YouTube Music o la app que uses. La letra aparece sola.</p></div>
-    <div><b>3</b><h3>¿Te gustó? Actívala</h3><p>Compra una vez, te llega la clave al correo, la pegas en la app y es tuya para siempre.</p></div>
+    <div><b>1</b><h3 data-i18n="s1_h">Download and install</h3><p data-i18n="s1_p">A normal Windows installer. You get 48 hours free with every feature, no card needed.</p></div>
+    <div><b>2</b><h3 data-i18n="s2_h">Play your music</h3><p data-i18n="s2_p">Open Spotify, YouTube Music or whatever you use. The lyrics appear on their own.</p></div>
+    <div><b>3</b><h3 data-i18n="s3_h">Like it? Activate it</h3><p data-i18n="s3_p">Buy once, the key arrives in your email, paste it in the app and it's yours forever.</p></div>
   </div>
 </div></section>
 
@@ -167,20 +171,20 @@
   .card .fine { font-size: 13px; color: var(--mut); margin: 14px 0 0; text-align: center; }
 </style>
 <section class="price" id="precio"><div class="wrap">
-  <h2>Un solo pago. Tuya para siempre.</h2>
-  <p class="mut">Sin suscripciones ni cobros sorpresa.</p>
+  <h2 data-i18n="pr_h2">One payment. Yours forever.</h2>
+  <p class="mut" data-i18n="pr_sub">No subscriptions, no surprise charges.</p>
   <div class="card">
-    <div class="amt">$<span class="js-price">9.99</span><small>USD · pago único</small></div>
+    <div class="amt">$<span class="js-price">9.99</span><small data-i18n="pr_amtsub">USD · one-time payment</small></div>
     <ul>
-      <li>Licencia de por vida</li>
-      <li>Úsala en <b>2 PCs</b> con Windows (puedes cambiar de PC cuando quieras)</li>
-      <li>Los 14 estilos, 8 fondos y todas las funciones</li>
-      <li>Pruébala 48 h gratis antes de pagar</li>
-      <li>Funciona sin internet hasta 14 días seguidos</li>
+      <li data-i18n="pr_l1">Lifetime license</li>
+      <li data-i18n="pr_l2">Use it on <b>2 Windows PCs</b> (you can switch PCs anytime)</li>
+      <li data-i18n="pr_l3">All 14 styles, 8 backgrounds and every feature</li>
+      <li data-i18n="pr_l4">Try it free for 48 h before paying</li>
+      <li data-i18n="pr_l5">Works offline for up to 14 days straight</li>
     </ul>
-    <a class="btn red js-buy" href="#" data-polar-checkout data-polar-checkout-theme="dark">Comprar ahora</a>
-    <a class="btn ghost js-dl" href="#">⬇ Primero probar gratis 48 h</a>
-    <p class="fine">Pago seguro con tarjeta a través de Polar. La clave te llega al correo al instante.</p>
+    <a class="btn red js-buy" href="#" data-polar-checkout data-polar-checkout-theme="dark" data-i18n="pr_buy">Buy now</a>
+    <a class="btn ghost js-dl" href="#" data-i18n="pr_dl">⬇ First try free for 48 h</a>
+    <p class="fine" data-i18n="pr_fine">Secure card payment through Polar. The key arrives in your email instantly.</p>
   </div>
 </div></section>
 
@@ -194,45 +198,22 @@
   details p { color: #cfc8d6; margin: -4px 0 20px; }
 </style>
 <section class="faq" id="preguntas"><div class="wrap">
-  <h2>Preguntas frecuentes</h2>
-  <details><summary>¿En qué computadoras funciona?</summary><p>En Windows 10 y Windows 11. Por ahora no hay versión para Mac. La versión para Android está en camino.</p></details>
-  <details><summary>¿Necesito internet?</summary><p>Sí, para buscar la letra de cada canción. La licencia se verifica de vez en cuando, pero la app sigue funcionando hasta 14 días sin conexión.</p></details>
-  <details><summary>¿En cuántas PCs puedo usarla?</summary><p>En 2 PCs a la vez. Si cambias de computadora, desactívala en la vieja desde Ajustes → Licencia (o desde tu portal de cliente de Polar) y actívala en la nueva.</p></details>
-  <details><summary>¿Salen todas las canciones?</summary><p>La app busca la letra sincronizada en LRCLIB, una base de datos abierta y hecha por la comunidad, que tiene millones de canciones. Si una canción no está, puedes buscarla a mano o verla sin sincronizar. Te recomendamos probar con tus canciones durante la prueba gratis.</p></details>
-  <details><summary>¿Cómo pago? ¿Es seguro?</summary><p>El pago lo procesa Polar con tarjeta de débito o crédito. Nosotros nunca vemos los datos de tu tarjeta.</p></details>
-  <details><summary>Perdí mi clave, ¿qué hago?</summary><p>Búscala en el correo de la compra o entra a tu portal de cliente de Polar con el mismo correo. Si no la encuentras, escríbenos a <span class="js-mail"></span>.</p></details>
-  <details><summary>¿Tengo que pagar cada mes?</summary><p>No. Es un pago único y la licencia no vence.</p></details>
+  <h2 data-i18n="faq_h2">Frequently asked questions</h2>
+  <details><summary data-i18n="q1">What computers does it work on?</summary><p data-i18n="a1">Windows 10 and 11. There's no Mac version yet. The Android version is on the way.</p></details>
+  <details><summary data-i18n="q2">Do I need internet?</summary><p data-i18n="a2">Yes, to find each song's lyrics. The license is checked now and then, but the app keeps working for up to 14 days with no connection.</p></details>
+  <details><summary data-i18n="q3">On how many PCs can I use it?</summary><p data-i18n="a3">On 2 PCs at a time. If you change computer, deactivate it on the old one from Settings → License (or from your Polar customer portal) and activate it on the new one.</p></details>
+  <details><summary data-i18n="q4">Do all songs show up?</summary><p data-i18n="a4">The app looks for synced lyrics on LRCLIB, an open community database with millions of songs. If a song isn't there, you can search it by hand or see it unsynced. We recommend trying your songs during the free trial.</p></details>
+  <details><summary data-i18n="q5">How do I pay? Is it safe?</summary><p data-i18n="a5">Payment is processed by Polar with a debit or credit card. We never see your card details.</p></details>
+  <details><summary data-i18n="q6">I lost my key, what do I do?</summary><p data-i18n="a6">Find it in the purchase email or log in to your Polar customer portal with the same email. If you can't find it, write to us at <span class="js-mail"></span>.</p></details>
+  <details><summary data-i18n="q7">Do I have to pay every month?</summary><p data-i18n="a7">No. It's a one-time payment and the license never expires.</p></details>
 </div></section>
 
 <footer><div class="wrap">
   <img src="img/brand-jdfr.png" alt="JDFR SST">
   <div>JF Vyrex Lyrics · © <span id="year">2026</span> JDFR SST</div>
-  <nav><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a class="js-mailto" href="#">Contacto</a></nav>
+  <nav><a href="terminos.html" data-i18n="foot_terms">Terms</a><a href="privacidad.html" data-i18n="foot_priv">Privacy</a><a class="js-mailto" href="#" data-i18n="foot_contact">Contact</a></nav>
 </div></footer>
 
-<script>
-{
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  const S = [
-    ['constelacion', 'Constelación', 'la frase completa unida con líneas de luz'],
-    ['orbita', 'Órbita 360°', 'las palabras giran en una esfera 3D'],
-    ['bomba', 'Bomba', 'las letras se juntan y explotan'],
-    ['hacia-ti', 'Hacia ti', 'las palabras vienen desde el fondo'],
-    ['apple', 'Apple Music', 'letra en cascada con brillo que avanza'],
-    ['kinetico', 'Impacto', 'una palabra gigante a la vez'],
-    ['karaoke', 'Karaoke', 'la línea se llena de color al cantar'],
-    ['profundidad', 'Profundidad', 'la frase se arma en 3D desde atrás'],
-    ['paisaje', 'Órbita en paisaje', 'con fondo de aurora animada'],
-  ];
-  const rail = document.getElementById('rail');
-  rail.innerHTML = S.map(([f, t, d]) => `<figure><img src="img/${f}.webp" alt="Estilo ${t}" loading="lazy" width="1100" height="619"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('');
-  const go = (dir) => rail.scrollBy({ left: dir * rail.firstElementChild.offsetWidth * 1.03, behavior: 'smooth' });
-  document.getElementById('prev').onclick = () => go(-1);
-  document.getElementById('next').onclick = () => go(1);
-  rail.tabIndex = 0;
-  rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
-}
-</script>
+<script src="i18n.js"></script>
 </body>
 </html>

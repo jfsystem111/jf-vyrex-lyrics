@@ -8,18 +8,16 @@ window.VYREX = {
   // Tu correo de soporte
   correo: 'jfsystem111@gmail.com',
 };
-// Rellena precio, correo y enlaces en la página
+// Enlaces. El texto, el precio y el correo los pone i18n.js (según el idioma).
 document.addEventListener('DOMContentLoaded', () => {
-  const V = window.VYREX, ok = (u) => u && !/TU-USUARIO|tucorreo/.test(u);
-  document.querySelectorAll('.js-price').forEach((e) => (e.textContent = V.precio));
-  document.querySelectorAll('.js-mail').forEach((e) => (e.textContent = V.correo));
-  document.querySelectorAll('.js-mailto').forEach((a) => { a.href = 'mailto:' + V.correo; a.title = V.correo; });
+  const V = window.VYREX, dlOk = V.descarga && !/TU-USUARIO/.test(V.descarga);
   document.querySelectorAll('.js-buy').forEach((a) => { a.href = V.checkout; });
+  document.querySelectorAll('.js-mailto').forEach((a) => { a.href = 'mailto:' + V.correo; a.title = V.correo; });
   document.querySelectorAll('.js-dl').forEach((a) => {
-    if (ok(V.descarga)) a.href = V.descarga;
-    else a.addEventListener('click', (e) => { e.preventDefault(); a.textContent = 'Descarga disponible muy pronto'; });
+    if (dlOk) a.href = V.descarga;
+    else a.addEventListener('click', (e) => { e.preventDefault(); a.textContent = (window.__T && window.__T.dl_soon) || 'Soon'; });
   });
-  // Pago dentro de la misma página (ventana de Polar), después de poner los enlaces
+  // Ventana de pago de Polar dentro de la misma página
   if (document.querySelector('[data-polar-checkout]')) {
     const s = document.createElement('script');
     s.src = 'https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.1/dist/embed.global.js';
