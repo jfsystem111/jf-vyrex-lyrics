@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JF Vyrex Lyrics</title>
+<meta name="claude:search" content="Página de ventas de una app de escritorio para Windows que muestra la letra de las canciones palabra por palabra al ritmo de la música. Tiene galería de estilos animados, funciones, precio de pago único con botón de compra, prueba gratis y preguntas frecuentes. Estilo oscuro con rojo y capturas de neón.">
+<meta name="description" content="Letras sincronizadas palabra por palabra al ritmo de tu música, para Spotify, YouTube Music, Apple Music y más. Prueba gratis 48 h. Pago único.">
+<meta property="og:title" content="JF Vyrex Lyrics — tu música, palabra por palabra">
+<meta property="og:description" content="Letras animadas al ritmo de tu música en tu PC. Prueba gratis 48 h.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<nav class="top"><div class="wrap">
+  <a class="brand" href="#"><img src="img/vyrex-mark.png" alt=""><img src="img/vyrex-wordmark.png" alt="JF Vyrex Lyrics"></a>
+  <a class="l" href="#funciones">Funciones</a>
+  <a class="l" href="#estilos">Estilos</a>
+  <a class="l" href="#precio">Precio</a>
+  <a class="l" href="#preguntas">Preguntas</a>
+  <a class="btn red js-dl" href="#precio">Descargar gratis</a>
+</div></nav>
+
+<style>
+  .hero { position: relative; padding: 64px 0 40px; overflow: hidden; background:
+      radial-gradient(60% 50% at 80% 30%, rgba(255,45,140,.28), transparent 70%),
+      radial-gradient(50% 45% at 10% 10%, rgba(255,45,75,.22), transparent 70%), var(--bg); }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 44px; align-items: center; }
+  .hero h1 { font-size: clamp(46px, 7vw, 84px); }
+  .hero h1 em { font-style: normal; color: var(--red); }
+  .hero .lead { font-size: 19px; color: #d9d3de; max-width: 30em; }
+  .hero .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 12px; }
+  .hero small { color: var(--mut); font-size: 14px; }
+  .shot { border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); box-shadow: 0 40px 90px rgba(0,0,0,.6), 0 0 80px rgba(255,45,120,.25); background: #000; }
+  .shot .bar { display: flex; gap: 7px; padding: 10px 12px; background: #16121b; }
+  .shot .bar i { width: 11px; height: 11px; border-radius: 50%; background: #3a3340; }
+  .shot .bar i:first-child { background: var(--red); }
+  .hero .shot { transform: perspective(1400px) rotateY(-7deg) rotateX(2deg); animation: float 7s ease-in-out infinite alternate; }
+  @keyframes float { to { transform: perspective(1400px) rotateY(-4deg) rotateX(0deg) translateY(-8px); } }
+  .hero .apps { margin-top: 46px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; }
+  .apps span { padding: 7px 14px; border-radius: 99px; background: rgba(255,255,255,.06); border: 1px solid var(--line); font-size: 14px; color: #ddd6e2; }
+  .apps b { width: 100%; text-align: center; font-weight: 500; color: var(--mut); font-size: 14px; margin-bottom: 4px; }
+  @media (max-width: 900px) { .hero .wrap { grid-template-columns: minmax(0,1fr); } .hero .shot { transform: none; animation: none; } }
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Tu música,<br><em>palabra por palabra.</em></h1>
+      <p class="lead">JF Vyrex Lyrics detecta la canción que suena en tu PC y te muestra la letra animada al ritmo exacto, con fondos que toman los colores de la portada.</p>
+      <div class="cta">
+        <a class="btn red js-dl" href="#precio">⬇ Descargar prueba gratis</a>
+        <a class="btn ghost js-buy" href="#precio" data-polar-checkout data-polar-checkout-theme="dark">Comprar · $<span class="js-price">9.99</span></a>
+      </div>
+      <small>48 horas gratis, sin tarjeta · Windows 10 y 11 · Pago único, sin suscripción</small>
+    </div>
+    <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/hero.webp" alt="JF Vyrex Lyrics mostrando la letra en estilo Constelación sobre la portada, con reloj de cristal y barra de controles" width="1600" height="900"></div>
+  </div>
+  <div class="wrap apps">
+    <b>Funciona con lo que ya escuchas</b>
+    <span>Spotify</span><span>YouTube Music</span><span>YouTube</span><span>Apple Music</span><span>SoundCloud</span><span>Deezer</span><span>TIDAL</span><span>Amazon Music</span><span>+ apps de Windows con controles de música</span>
+  </div>
+</header>
+
+<style>
+  .feat { padding: 90px 0; background: var(--bg2); }
+  .row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 50px; align-items: center; margin-bottom: 90px; }
+  .row:last-of-type { margin-bottom: 0; }
+  .row.flip > :first-child { order: 2; }
+  .row h2 { font-size: clamp(32px, 4.4vw, 46px); }
+  .row p { color: #cfc8d6; font-size: 17px; }
+  .row ul { padding-left: 1.1em; color: #cfc8d6; } .row li { margin-bottom: 6px; } .row li::marker { color: var(--red); }
+  .row .shot { border-radius: 14px; }
+  @media (max-width: 860px) { .row { grid-template-columns: minmax(0,1fr); gap: 24px; margin-bottom: 64px; } .row.flip > :first-child { order: 0; } }
+  .extras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; margin-top: 90px; border-radius: 18px; overflow: hidden; }
+  .extras div { background: #0b090e; padding: 24px; }
+  @media (max-width: 860px) { .extras { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+  @media (max-width: 520px) { .extras { grid-template-columns: minmax(0,1fr); } }
+  .extras h3 { font-size: 24px; color: #fff; margin-bottom: .3em; }
+  .extras p { color: var(--mut); font-size: 15px; margin: 0; }
+</style>
+<section class="feat" id="funciones"><div class="wrap">
+  <div class="row">
+    <div>
+      <h2>Se conecta solo.<br>Tú solo pones play.</h2>
+      <p>No hay que buscar ni pegar nada. La app lee lo que suena en Windows y en tu navegador, encuentra la letra sincronizada y la sigue segundo a segundo, aunque adelantes o pauses la canción.</p>
+      <ul><li>Detecta la app que suena y cambia sola entre ellas</li><li>Con la extensión para Chrome o Edge sabe el segundo exacto de Spotify Web, YouTube y más</li><li>Controla play, pausa, anterior y siguiente desde la misma pantalla</li></ul>
+    </div>
+    <div class="shot"><img src="img/karaoke.webp" alt="Estilo Karaoke con la línea actual resaltada" loading="lazy" width="1100" height="619"></div>
+  </div>
+  <div class="row flip">
+    <div>
+      <h2>Cada palabra cae<br>en el golpe.</h2>
+      <p>Las palabras aparecen al ritmo de la canción: la app calcula el tempo, alinea cada palabra con el compás y, si quieres, escucha el audio de tu PC para que los efectos latan con el bajo.</p>
+      <ul><li>Sincronización palabra por palabra cuando la letra lo permite</li><li>Ajuste fino de adelanto y retraso</li><li>DJ inteligente: cambia de estilo y fondo en el coro según la energía de la canción</li></ul>
+    </div>
+    <div class="shot"><img src="img/hacia-ti.webp" alt="Estilo Hacia ti con una palabra grande sobre una galaxia" loading="lazy" width="1100" height="619"></div>
+  </div>
+  <div class="row">
+    <div>
+      <h2>Tu portada<br>es el escenario.</h2>
+      <p>El fondo toma los colores de la portada de cada canción y se mueve con ella. Si prefieres, elige un paisaje, el espacio, una galaxia, niebla o un fondo retro.</p>
+      <ul><li>8 fondos animados, en calidad HD</li><li>Temas guardables: tu combinación favorita con un clic</li><li>Estudio 3D para elegir estilos y fondos viendo el resultado en vivo</li></ul>
+    </div>
+    <div class="shot"><img src="img/paisaje.webp" alt="Estilo Órbita sobre un paisaje nocturno con aurora" loading="lazy" width="1100" height="619"></div>
+  </div>
+  <div class="extras">
+    <div><h3>Reloj de cristal</h3><p>Grande y transparente, se funde con el fondo como en el iPhone. Con 5 diseños.</p></div>
+    <div><h3>Borde LED</h3><p>Una línea de luz recorre el contorno de la pantalla al ritmo, con los colores de la portada.</p></div>
+    <div><h3>Miniatura flotante</h3><p>Una ventanita siempre encima para seguir la letra mientras trabajas o juegas.</p></div>
+    <div><h3>Pantalla completa</h3><p>Para la tele, la fiesta o el segundo monitor. Los controles se esconden solos.</p></div>
+    <div><h3>Tus propios archivos</h3><p>También funciona con tus MP3 y archivos de música locales.</p></div>
+    <div><h3>Atajos</h3><p>Ctrl + Shift + L para mostrarla y Ctrl + Shift + M para la miniatura, desde cualquier app.</p></div>
+  </div>
+</div></section>
+
+<style>
+  .styles { padding: 90px 0; background: radial-gradient(60% 60% at 50% 0%, rgba(255,45,75,.14), transparent 70%), var(--bg); }
+  .styles .head { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; margin-bottom: 26px; }
+  .styles .head p { color: var(--mut); margin: 0 auto 0 0; max-width: 36em; }
+  .styles .nb { display: flex; gap: 8px; }
+  .styles .nb button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); color: #fff; font-size: 20px; cursor: pointer; }
+  .rail { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px max(20px, calc((100vw - 1200px) / 2)) 18px; scroll-padding-inline: max(20px, calc((100vw - 1200px) / 2)); scrollbar-width: thin; }
+  .rail figure { margin: 0; flex: 0 0 min(82vw, 620px); scroll-snap-align: start; }
+  .rail img { border-radius: 14px; border: 1px solid var(--line); aspect-ratio: 16/9; object-fit: cover; width: 100%; }
+  .rail figcaption { margin-top: 10px; font-size: 15px; color: var(--mut); } .rail figcaption b { color: #fff; font-family: Antonio, sans-serif; font-size: 22px; font-weight: 600; margin-right: 8px; }
+</style>
+<section class="styles" id="estilos">
+  <div class="wrap head">
+    <h2 style="width:100%">14 formas de ver<br>tu canción.</h2>
+    <p>Desde una constelación que une las palabras con líneas, hasta letras que explotan en el golpe. Estos son algunos:</p>
+    <div class="nb"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Siguiente">›</button></div>
+  </div>
+  <div class="rail" id="rail"></div>
+  <p class="wrap mut" style="font-size:13px;margin-top:8px">Capturas reales de la app con una canción y portada de ejemplo.</p>
+</section>
+
+<style>
+  .how { padding: 90px 0; background: var(--bg2); }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 28px; margin-top: 30px; }
+  .steps div { border-top: 3px solid var(--red); padding-top: 18px; }
+  .steps b { font-family: Antonio, sans-serif; font-size: 44px; color: var(--red); display: block; line-height: 1; margin-bottom: 8px; }
+  .steps h3 { font-size: 26px; } .steps p { color: var(--mut); margin: 0; }
+</style>
+<section class="how"><div class="wrap">
+  <h2>Listo en 2 minutos.</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Descarga e instala</h3><p>Un instalador normal de Windows. Tienes 48 horas gratis con todas las funciones, sin poner tarjeta.</p></div>
+    <div><b>2</b><h3>Pon tu música</h3><p>Abre Spotify, YouTube Music o la app que uses. La letra aparece sola.</p></div>
+    <div><b>3</b><h3>¿Te gustó? Actívala</h3><p>Compra una vez, te llega la clave al correo, la pegas en la app y es tuya para siempre.</p></div>
+  </div>
+</div></section>
+
+<style>
+  .price { padding: 100px 0; background: radial-gradient(50% 60% at 50% 40%, rgba(255,45,75,.22), transparent 70%), var(--bg); text-align: center; }
+  .card { max-width: 480px; margin: 30px auto 0; padding: 36px 32px; border-radius: 26px; text-align: left;
+    background: linear-gradient(160deg, rgba(255,255,255,.1), rgba(255,255,255,.03)); border: 1px solid rgba(255,255,255,.16); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  .card .amt { font-family: Antonio, sans-serif; font-size: 76px; line-height: 1; } .card .amt small { font-size: 22px; color: var(--mut); margin-left: 6px; white-space: nowrap; }
+  @media (max-width: 420px) { .card .amt small { display: block; margin: 6px 0 0; } .card { padding: 28px 20px; } }
+  .card ul { list-style: none; padding: 0; margin: 22px 0 26px; } .card li { padding: 7px 0 7px 30px; position: relative; border-bottom: 1px solid var(--line); }
+  .card li::before { content: '✓'; position: absolute; left: 4px; color: var(--red); font-weight: 800; }
+  .card .btn { width: 100%; } .card .btn + .btn { margin-top: 10px; }
+  .card .fine { font-size: 13px; color: var(--mut); margin: 14px 0 0; text-align: center; }
+</style>
+<section class="price" id="precio"><div class="wrap">
+  <h2>Un solo pago. Tuya para siempre.</h2>
+  <p class="mut">Sin suscripciones ni cobros sorpresa.</p>
+  <div class="card">
+    <div class="amt">$<span class="js-price">9.99</span><small>USD · pago único</small></div>
+    <ul>
+      <li>Licencia de por vida</li>
+      <li>Úsala en <b>2 PCs</b> con Windows (puedes cambiar de PC cuando quieras)</li>
+      <li>Los 14 estilos, 8 fondos y todas las funciones</li>
+      <li>Pruébala 48 h gratis antes de pagar</li>
+      <li>Funciona sin internet hasta 14 días seguidos</li>
+    </ul>
+    <a class="btn red js-buy" href="#" data-polar-checkout data-polar-checkout-theme="dark">Comprar ahora</a>
+    <a class="btn ghost js-dl" href="#">⬇ Primero probar gratis 48 h</a>
+    <p class="fine">Pago seguro con tarjeta a través de Polar. La clave te llega al correo al instante.</p>
+  </div>
+</div></section>
+
+<style>
+  .faq { padding: 90px 0; background: var(--bg2); }
+  .faq .wrap { max-width: 860px; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; padding: 20px 0; font-weight: 650; font-size: 17.5px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::after { content: '+'; color: var(--red); font-size: 24px; line-height: 1; transition: transform .2s; }
+  details[open] summary::after { transform: rotate(45deg); }
+  details p { color: #cfc8d6; margin: -4px 0 20px; }
+</style>
+<section class="faq" id="preguntas"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿En qué computadoras funciona?</summary><p>En Windows 10 y Windows 11. Por ahora no hay versión para Mac. La versión para Android está en camino.</p></details>
+  <details><summary>¿Necesito internet?</summary><p>Sí, para buscar la letra de cada canción. La licencia se verifica de vez en cuando, pero la app sigue funcionando hasta 14 días sin conexión.</p></details>
+  <details><summary>¿En cuántas PCs puedo usarla?</summary><p>En 2 PCs a la vez. Si cambias de computadora, desactívala en la vieja desde Ajustes → Licencia (o desde tu portal de cliente de Polar) y actívala en la nueva.</p></details>
+  <details><summary>¿Salen todas las canciones?</summary><p>La app busca la letra sincronizada en LRCLIB, una base de datos abierta y hecha por la comunidad, que tiene millones de canciones. Si una canción no está, puedes buscarla a mano o verla sin sincronizar. Te recomendamos probar con tus canciones durante la prueba gratis.</p></details>
+  <details><summary>¿Cómo pago? ¿Es seguro?</summary><p>El pago lo procesa Polar con tarjeta de débito o crédito. Nosotros nunca vemos los datos de tu tarjeta.</p></details>
+  <details><summary>Perdí mi clave, ¿qué hago?</summary><p>Búscala en el correo de la compra o entra a tu portal de cliente de Polar con el mismo correo. Si no la encuentras, escríbenos a <span class="js-mail"></span>.</p></details>
+  <details><summary>¿Tengo que pagar cada mes?</summary><p>No. Es un pago único y la licencia no vence.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <img src="img/brand-jdfr.png" alt="JDFR SST">
+  <div>JF Vyrex Lyrics, creada por Jhon David Fernández Rodríguez<br>Hecho en Bolivia 🇧🇴 · © <span id="year">2026</span> JDFR SST</div>
+  <nav><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a class="js-mailto" href="#">Contacto</a></nav>
+</div></footer>
+
+<script>
+{
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const S = [
+    ['constelacion', 'Constelación', 'la frase completa unida con líneas de luz'],
+    ['orbita', 'Órbita 360°', 'las palabras giran en una esfera 3D'],
+    ['bomba', 'Bomba', 'las letras se juntan y explotan'],
+    ['hacia-ti', 'Hacia ti', 'las palabras vienen desde el fondo'],
+    ['apple', 'Apple Music', 'letra en cascada con brillo que avanza'],
+    ['kinetico', 'Impacto', 'una palabra gigante a la vez'],
+    ['karaoke', 'Karaoke', 'la línea se llena de color al cantar'],
+    ['profundidad', 'Profundidad', 'la frase se arma en 3D desde atrás'],
+    ['paisaje', 'Órbita en paisaje', 'con fondo de aurora animada'],
+  ];
+  const rail = document.getElementById('rail');
+  rail.innerHTML = S.map(([f, t, d]) => `<figure><img src="img/${f}.webp" alt="Estilo ${t}" loading="lazy" width="1100" height="619"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('');
+  const go = (dir) => rail.scrollBy({ left: dir * rail.firstElementChild.offsetWidth * 1.03, behavior: 'smooth' });
+  document.getElementById('prev').onclick = () => go(-1);
+  document.getElementById('next').onclick = () => go(1);
+  rail.tabIndex = 0;
+  rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
+}
+</script>
+</body>
+</html>
